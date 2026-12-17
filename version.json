@@ -1,5 +1,8 @@
 {
   "version": "1.0.0",
   "critical": false,
-  "changelog": ["Første udgivelse"]
+  "changelog": [
+    "Første udgave: kartelfly-røveri på KD Island med cutscenes, vagter, kasser og airdrop"
+  ],
+  "download": "https://komadev.dk"
 }
